@@ -1,5 +1,9 @@
 [WIP]
 
-### Regional Point Limits
+## Overview
+
+Various interactions in the world such as killing mobs and mining ores will drop skill points. Each time you collect enough points you will gain skill levels, and the number of points required to level up increases with your level. These levels can be spent to upgrade skills, but this does not decrease the level up cost. For example, a player can be at level 5 but only have 2 spendable levels because they spent 3 levels previously.
+
+## Regional Point Limits
 
 To prevent players from building mob farms for skill points, there are a limited number of points available per player from killing mobs per region. Each chunk, structure, and mob spawner has its own limit.
