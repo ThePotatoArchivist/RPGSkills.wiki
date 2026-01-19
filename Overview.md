@@ -4,6 +4,10 @@ RPGSkills revolves around several main concepts: points & levels, skills, lock g
 
 Various interactions in the world such as killing mobs and mining ores will drop **skill points**. Each time you collect enough points you will gain **skill levels**, and the number of points required to level up increases with your level. These levels can be spent to upgrade skills, but this does not decrease the level up cost. For example, a player can be at level 5 but only have 2 **spendable levels** because they spent 3 levels previously.
 
+### [[Boss Mechanics]]
+
+RPGSkills is designed for use in packs centered on defeating bosses. To encourage players to fight bosses, there is a **level cap** that players cannot level up past until they defeat new types of bosses to raise the cap. Defeating new types of bosses also globally increases the difficulty by giving monsters stat buffs.
+
 ## [[Skill]]
 
 Levels can be spent to upgrade **skills**. Each skill has a number of **skill levels**. Each skill level can contain attribute modifiers (such as enhanced speed, attack damage, etc.) and jobs, as well as unlock lock groups.
