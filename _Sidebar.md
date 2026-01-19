@@ -1,3 +1,4 @@
+[[Home]]
 [[Overview]]
 
 ## Main concepts
@@ -14,3 +15,4 @@
 - [[Tags]]
 - [[Config]]
 - [[Compat]]
+- [[Commands]]
