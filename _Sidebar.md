@@ -15,5 +15,6 @@
 
 - [[Tags]]
 - [[Config]]
+- [[Advancement Triggers & Conditions]]
 - [[Compat]]
 - [[Commands]]
