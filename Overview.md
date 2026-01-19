@@ -1,0 +1,29 @@
+RPGSkills revolves around several main concepts: points & levels, skills, lock groups, classes, and jobs.
+
+## [[Points & Levels]]
+
+Various interactions in the world will drop **skill points**. Each time you collect enough points you will gain **skill levels**, and the number of points required to level up increases with your level. These levels can be spent to upgrade skills, but this does not decrease the level up cost. For example, a player can be at level 5 but only have 2 **spendable levels** because they spent 3 levels previously.
+
+## [[Skill]]
+
+Levels can be spent to upgrade **skills**. Each skill has a number of **skill levels**. Each skill level can contain attribute modifiers (such as enhanced speed, attack damage, etc.) and jobs, as well as unlock lock groups.
+
+Example: Dexterity level 2 unlocks increases movement speed by 5%
+
+## [[Lock Group]]
+
+A **lock group** specifies a collection of interactions that will be gated behind certain skill requirements. The interactions that can be blocked currently are using items, using blocks, using entities, crafting items, and applying enchantments on anvil. A lock group can require multiple skills and have alternative unlock paths.
+
+Example: A lock group requires Dexterity 2 and Vitality 1 to use a bow
+
+## [[Class]]
+
+When a player first joins the world, they may pick one of many **classes**. A class gives a player starting skill levels. Class choice is permanent, but since it only affects the player's starting levels, it is only meant to give the player a starting direction, and they are free to invest points wherever they like afterwards.
+
+Example: An archer class starts with 2 levels in Dexterity and 1 level in Vitality
+
+## [[Job]]
+
+**Jobs** provide tasks that players can complete to gain skill points. Each job has a number of **tasks**, a skill point reward, and a cooldown. Each task involves doing something in the world a certain number of times. After completion, the job cannot be progressed again until the cooldown finishes.
+
+Example: A fletching job requires the player to break 64 gravel and craft 32 arrows, rewarding the player with 8 skill points and going on a 3 minute cooldown
