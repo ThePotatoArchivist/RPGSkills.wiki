@@ -2,7 +2,7 @@
 
 ## Main concepts
 
-- [[Skill Points]]
+- [[Points & Levels]]
 - [[Skill]]
 - [[Lock Group]]
 - [[Class]]
