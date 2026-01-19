@@ -3,6 +3,7 @@
 ## Main concepts
 
 - [[Points & Levels]]
+  - [[Boss Mechanics]]
 - [[Skill]]
 - [[Lock Group]]
 - [[Class]]
@@ -10,4 +11,6 @@
 
 ## Other
 
-- [[Configuration]]
+- [[Tags]]
+- [[Config]]
+- [[Compat]]
