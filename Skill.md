@@ -62,7 +62,7 @@ Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
 }
 ```
 
-## Example
+### Example
 
 ```json
 {
