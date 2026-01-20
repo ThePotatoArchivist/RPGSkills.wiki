@@ -61,3 +61,26 @@ Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
   }
 }
 ```
+
+## Example
+
+```json
+{
+  "name": "Example Skill",
+  "icon": "minecraft:potato",
+  "levels": {
+    "1": {
+      "attributes": {
+        "minecraft:generic.armor": 1,
+        "minecraft:generic.attack_speed": {"amount": 0.05, "operation": "add_multiplied_base"}
+      }
+    },
+    "3": {
+      "jobs": [
+        "rpgserver:example_job"
+      ]
+    },
+    "10": {}
+  }
+}
+```
