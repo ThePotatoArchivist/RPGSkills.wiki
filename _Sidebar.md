@@ -1,6 +1,8 @@
-[[Home]]
+# Contents
 
-[[Overview]]
+- [[Home]]
+- [[Overview]]
+- [[Development Setup]]
 
 ## Main concepts
 
@@ -19,4 +21,3 @@
 - [[Attributes]]
 - [[Compat]]
 - [[Commands]]
-- [[JSON Schemas]]
