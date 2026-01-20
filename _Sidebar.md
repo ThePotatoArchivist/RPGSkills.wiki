@@ -18,3 +18,4 @@
 - [[Advancement Triggers & Conditions]]
 - [[Compat]]
 - [[Commands]]
+- [[JSON Schemas]]
