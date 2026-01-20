@@ -29,7 +29,7 @@ Classes are defined at `data/<namespace>/rpgskills/class/<path>.json`
 }
 ```
 
-## Example
+### Example
 
 ```json
 {
