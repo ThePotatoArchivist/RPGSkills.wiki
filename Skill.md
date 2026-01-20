@@ -46,7 +46,7 @@ Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
       }
     },
 
-    // Empty level can be skipped (here there is no level 2)
+    // Empty levels can be skipped (here there is no level 2)
 
     "3": {
     
@@ -56,7 +56,7 @@ Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
       ]
     },
 
-    // The highest skill will determine the max level, and may be empty
+    // The highest skill will determine the max level
     "10": {}
   }
 }
