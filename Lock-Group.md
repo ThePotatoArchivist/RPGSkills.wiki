@@ -1,0 +1,126 @@
+[WIP]
+
+## Overview
+
+A **lock group** specifies a collection of interactions that will be gated behind certain skill requirements. The interactions that can be blocked currently are using items, using blocks, using entities, crafting items, and applying enchantments on anvil. A lock group can require multiple skills and have alternative unlock paths.
+
+## Blockable Interactions
+
+### Item
+
+- Right-clicking with the item is prevented, including placing blocks
+- The item cannot be used to mine blocks
+- The item cannot be used to attack
+- The item cannot be equipped to equipment slots, [Accessories](https://modrinth.com/mod/accessories) is supported
+- The item does not grant attribute modifiers such as mining speed, attack damage, armor points, etc
+
+### Block
+
+- Right-clicking the block is prevented, for example opening chests & pressing buttons
+
+### Crafting
+
+- The item cannot be crafted
+  - Supports crafting and smithing
+  - Supports mechanical fusion from [L_Ender's Cataclysm](https://modrinth.com/mod/l_enders-cataclysm)
+  - Supports all recipe types except carving from Bob's Mob Gear
+  - Does not prevent redstone crafters, smelting, and most modded crafting
+
+### Entity
+
+- Right-clicking the entity is prevented, for example trading with villagers or mounting horses
+
+### Enchantments
+
+- The enchantment cannot be applied using an anvil
+
+## JSON Format
+
+Lock groups are defined at `data/<namespace>/rpgskills/lockgroup/<path>.json`
+
+```jsonc
+{
+  // Requirements to unlock the content in this lock group
+  // This lock group requires 3 levels in dexterity and 6 levels in strength
+  "requirements": {
+    "example:dexterity": 3,
+    "example:strength": 6
+  },
+
+  // Can also be an array for alternative requirements
+  // This lock group requires 3 dexterity & 6 strength OR 4 vitality
+  "requirements": [
+    {
+      "example:dexterity": 3,
+      "example:strength": 6
+    },
+    {
+      "example:vitality": 4
+    }
+  ],
+
+  // Each of `items`, `blocks`, `entities`, `recipes`, and `enchantments` specifies a list of entries & tags to prevent those interactions
+
+  "items": [
+    "minecraft:stone",
+    "#minecraft:buttons"
+  ],
+
+  "blocks": {
+   
+    // Can optionally include a message that appears when the player tries to perform this interaction
+    "message": "You haven't learned how to craft",
+
+    "entries": [
+      "minecraft:crafting_table",
+      "minecraft:anvil"
+    ]
+  },
+
+  "entities": [
+    "minecraft:villager"
+  ],
+
+  "enchantments": [
+    "minecraft:aqua_affinity"
+  ],
+
+  // Item craft blocking is called `recipes` for legacy reasons
+  "recipes": [
+    "#minecraft:swords"
+  ]
+
+  // A section can be omitted if it is empty
+}
+```
+
+### Example
+
+```json
+{
+  "requirements": {
+    "example:dexterity": 3,
+    "example:strength": 6
+  },
+  "items": [
+    "minecraft:stone",
+    "#minecraft:buttons"
+  ],
+  "blocks": {
+    "message": "You haven't learned how to craft",
+    "entries": [
+      "minecraft:crafting_table",
+      "minecraft:anvil"
+    ]
+  },
+  "entities": [
+    "minecraft:villager"
+  ],
+  "enchantments": [
+    "minecraft:aqua_affinity"
+  ],
+  "recipes": [
+    "#minecraft:swords"
+  ]
+}
+```
