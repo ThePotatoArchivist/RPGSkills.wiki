@@ -16,6 +16,7 @@
 - [[Tags]]
 - [[Config]]
 - [[Advancement Triggers & Conditions]]
+- [[Attributes]]
 - [[Compat]]
 - [[Commands]]
 - [[JSON Schemas]]
