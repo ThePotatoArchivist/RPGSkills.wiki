@@ -8,29 +8,12 @@ Various interactions in the world will drop skill points. Each time you collect 
 
 ## Sources
 
-### Killing Mobs
-
-Killing mobs will drop skill points proportional to the amount of XP they would normally drop, by default half (configurable). Skill point drops from mobs are subject to [Regional Point Limits](#regional-point-limits).
-
-### Breeding Animals
-
-Breeding animals will drop by default 1-2 skill points.
-
-### Mining Ores
-
-Mining ores will drop skill points proportional to the amount of XP they would normally drop, by default half.
-
-### Fishing
-
-Fishing will drop by default 1-3 skill points.
-
-### Advancements
-
-Advancements will give skill points proportional to the amount of XP they would normally drop, by default the same.
-
-### Jobs
-
-Skills can unlock jobs which provide tasks players can complete to earn skill points. See [[Job]] for more information.
+- Killing mobs will drop skill points proportional to the amount of XP they would normally drop, by default half (configurable). Skill point drops from mobs are subject to [Regional Point Limits](#regional-point-limits).
+- Breeding animals will drop by default 1-2 skill points
+- Mining ores will drop skill points proportional to the amount of XP they would normally drop, by default half
+- Fishing will drop by default 1-3 skill points
+- Advancements will give skill points proportional to the amount of XP they would normally drop, by default the same
+- Skills can unlock jobs which provide tasks players can complete to earn skill points. See [[Job]] for more information
 
 ## Regional Point Limits
 
