@@ -52,7 +52,7 @@ Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
     
       // Array of jobs the player unlocks by reaching this level
       "jobs": [
-        "rpgserver:example_job"
+        "example:job1"
       ]
     },
 
@@ -77,7 +77,7 @@ Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
     },
     "3": {
       "jobs": [
-        "rpgserver:example_job"
+        "example:job1"
       ]
     },
     "10": {}
