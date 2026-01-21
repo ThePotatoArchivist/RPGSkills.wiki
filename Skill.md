@@ -2,6 +2,8 @@
 
 Levels can be spent to upgrade **skills**. Each skill has a number of **skill levels**. Each skill level can contain attribute modifiers (such as enhanced speed, attack damage, etc.) and jobs, as well as unlock lock groups.
 
+## UI
+
 ## JSON Format
 
 Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
