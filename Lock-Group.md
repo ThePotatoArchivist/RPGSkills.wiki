@@ -34,6 +34,8 @@ A **lock group** specifies a collection of interactions that will be gated behin
 
 - The enchantment cannot be applied using an anvil
 
+## UI
+
 ## JSON Format
 
 Lock groups are defined at `data/<namespace>/rpgskills/lockgroup/<path>.json`
