@@ -1,8 +1,12 @@
 ## Overview
 
-Jobs provide tasks that players can complete to gain skill points. Each job has a number of tasks, a skill point reward, and a cooldown. Each task involves doing something in the world a certain number of times. After completion, the job cannot be progressed again until the cooldown finishes.
+**Jobs** provide tasks that players can complete to gain skill points. Each job has a number of **tasks**, a skill point reward, and a cooldown. Each task involves doing something in the world a certain number of times. After completion, the job cannot be progressed again until the cooldown finishes.
 
 ## UI
+
+## Tasks
+
+Tasks are based on advancement triggers and conditions. See [Minecraft Wiki](https://minecraft.wiki/w/Advancement_definition#List_of_triggers) and [Misode](https://misode.github.io/advancement/) for assistance on writing triggers.
 
 ## JSON Format
 
