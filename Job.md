@@ -1,0 +1,78 @@
+## Overview
+
+Jobs provide tasks that players can complete to gain skill points. Each job has a number of tasks, a skill point reward, and a cooldown. Each task involves doing something in the world a certain number of times. After completion, the job cannot be progressed again until the cooldown finishes.
+
+## UI
+
+## JSON Format
+
+Skills are defined at `data/<namespace>/rpgskills/job/<path>.json`
+
+```jsonc
+{
+  // Name of the job
+  "name": "Example Job",
+  
+  // Cooldown in ticks, becomes active when the job is completed and prevents progress on any tasks of this job
+  "cooldown_ticks": 6000,
+
+  // How many points to give the player 
+  "reward_points": 20,
+
+  // If the skill points should be spawned as orbs instead of being given to the player instantly
+  // optional, defaults to false
+  "spawn_as_orbs": true,
+
+  // A list of tasks that all need to be completed to complete this job
+  "tasks": {
+
+    // Each task needs an arbitrary id
+    "eat_pork": {
+
+      // Description of the task to perform
+      "description": "Eat porkchop",
+
+      // How many times this task must be performed
+      "count": 4,
+
+      // Advancement trigger & conditions that must occur to count for the task
+      // See https://minecraft.wiki/w/Advancement_definition#List_of_triggers and https://misode.github.io/advancement/
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:porkchop",
+            "minecraft:cooked_porkchop"
+          ]
+        }
+      }
+
+    }
+  }
+}
+```
+
+### Example
+
+```jsonc
+{
+  "name": "Example Job",
+  "cooldown_ticks": 6000,
+  "reward_points": 20,
+  "tasks": {
+    "eat_pork": {
+      "description": "Eat porkchop",
+      "count": 4,
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:porkchop",
+            "minecraft:cooked_porkchop"
+          ]
+        }
+      }
+    }
+  }
+}
+```
