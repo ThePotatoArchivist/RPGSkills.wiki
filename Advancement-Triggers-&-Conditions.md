@@ -50,3 +50,36 @@ This trigger will succeed when the player crafts any sword.
 ```
 
 ## Conditions
+
+### `rpgskills:is_monster`
+
+Checks if an entity extends the `Monster` class in Java.
+
+#### Fields
+
+- `entity`: specifies the entity to check from the loot context.
+
+#### Example
+
+```json
+{
+  "condition": "rpgskills:is_monster",
+  "entity": "this"
+}
+```
+
+### `rpgskills:max_age`
+
+Checks if a block has an `age` state that is set to the maximum value, such as a crop.
+
+#### Fields
+
+None
+
+#### Example
+
+```json
+{
+  "condition": "rpgskills:max_age"
+}
+```
