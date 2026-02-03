@@ -4,6 +4,8 @@
 
 ## UI
 
+The player's current jobs can be viewed in the jobs menu, by default bound to `J`.
+
 ## Tasks
 
 Tasks are based on advancement triggers and conditions. You can use [Misode](https://misode.github.io/advancement/) to generate these, and the [Minecraft Wiki](https://minecraft.wiki/w/Advancement_definition#List_of_triggers) may also be helpful. Note that the Minecraft wiki is for the latest version of Minecraft which may have changes since 1.21, and in Misode make sure you set the version to `1.21-1.21.1`.
