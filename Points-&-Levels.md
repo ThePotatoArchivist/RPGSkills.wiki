@@ -23,4 +23,4 @@ To prevent players from building mob farms for skill points, there are a limited
 
 ## Level Cap
 
-See [[Boss Mechanics]] for more information.
+There is a level cap that players cannot level up past until they defeat new types of bosses to raise the cap. See [[Boss Mechanics]] for more information.
