@@ -6,7 +6,7 @@
 
 ## Tasks
 
-Tasks are based on advancement triggers and conditions. See [Minecraft Wiki](https://minecraft.wiki/w/Advancement_definition#List_of_triggers) and [Misode](https://misode.github.io/advancement/) for assistance on writing triggers.
+Tasks are based on advancement triggers and conditions. See [Minecraft Wiki](https://minecraft.wiki/w/Advancement_definition#List_of_triggers) and [Misode](https://misode.github.io/advancement/) for assistance on writing triggers. Note that the Minecraft wiki is for the latest version of Minecraft which may have changes since 1.21, and in Misode make sure you set the version to `1.21-1.21.1`.
 
 ## JSON Format
 
