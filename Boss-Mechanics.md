@@ -4,7 +4,7 @@ RPGSkills is designed for use in packs centered on defeating bosses. Defeating b
 
 ## Level Cap
 
-To encourage players to fight bosses, there is a level cap that players cannot level up past until they defeat new types of bosses to raise the cap. If a player is at the level cap, they cannot pick up skill points until the cap is raised. Defeating the same boss multiple times will not raise the level cap, only the first defeat counts. Once all types of bosses are defeated, the level cap is removed and players can level up arbitrarily high. The base cap and cap increase are configurable.
+To encourage players to fight bosses, there is a level cap that players cannot level up past until they defeat new types of bosses to raise the cap. If a player is at the level cap, they cannot pick up skill points until the cap is raised. Defeating the same boss multiple times will not raise the level cap, only the first defeat counts. Once all types of bosses are defeated, the level cap is removed and players can level up arbitrarily high. The base cap and cap increase are configurable, by default they are both set to 10.
 
 ## Buffs
 
