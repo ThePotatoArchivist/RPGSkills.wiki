@@ -4,6 +4,10 @@ When a player first joins the world, they may pick one of many **classes**. A cl
 
 The player's starting level is the total of starting skill levels. For example if a class starts with 2 levels in dexterity & 3 levels in strength, the player will start at level 5.
 
+## UI
+
+When a player joins the world for the first time, they will be presented with a dialogue to view all the classes and choose one.
+
 ## JSON Format
 
 Classes are defined at `data/<namespace>/rpgskills/class/<path>.json`
