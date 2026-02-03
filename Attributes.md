@@ -1,4 +1,4 @@
-The mod provides several attributes to aid in creating skills.
+The mod provides several attributes for use in [skill](Skills).
 
 | Attribute | Default | Behavior |
 | --------- | ------- | -------- |
