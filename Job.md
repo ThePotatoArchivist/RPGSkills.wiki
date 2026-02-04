@@ -6,6 +6,10 @@
 
 The player's current jobs can be viewed in the jobs menu, by default bound to <kbd>J</kbd>.
 
+<img width="1074" height="650" alt="Job UI" src="https://github.com/user-attachments/assets/9bba1231-00c9-450c-9680-e89490547400" />
+
+Each player can only have at most 10 jobs active. The player can freely activate and deactivate jobs, but deactivating a job will lose its task progress.
+
 ## Tasks
 
 Tasks are based on advancement triggers and conditions. You can use [Misode](https://misode.github.io/advancement/) to generate these, and the [Minecraft Wiki](https://minecraft.wiki/w/Advancement_definition#List_of_triggers) may also be helpful. Note that the Minecraft wiki is for the latest version of Minecraft which may have changes since 1.21, and in Misode make sure you set the version to `1.21`.
