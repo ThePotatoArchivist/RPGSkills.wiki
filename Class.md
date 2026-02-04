@@ -6,7 +6,10 @@ The player's starting level is the total of starting skill levels. For example i
 
 ## UI
 
-When a player joins the world for the first time, they will be presented with a dialogue to view all the classes and choose one.
+When a player joins the world for the first time, they will be presented with a dialog to view all the classes and choose one.
+
+<img width="1078" height="720" alt="Class selection dialog" src="https://github.com/user-attachments/assets/775ccecd-1ef7-4c42-a67b-1c6fb15fae40" />
+
 
 ## JSON Format
 
