@@ -18,7 +18,7 @@ RPGSkills is designed for use in packs centered on defeating bosses. To encourag
 
 Levels can be spent to upgrade **skills**. Each skill has a number of **skill levels**. Each skill level can contain attribute modifiers (such as enhanced speed, attack damage, etc.) and jobs, as well as unlock lock groups.
 
-Example: Dexterity level 2 unlocks increases movement speed by 5%
+Example: Dexterity level 2 increases movement speed by 5%
 
 <img width="541" height="702" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
 
