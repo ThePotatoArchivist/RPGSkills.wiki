@@ -13,11 +13,14 @@
 - [[Class]]
 - [[Job]]
 
-## Other
+## Other datapack elements
 
 - [[Tags]]
-- [[Config]]
 - [[Advancement Triggers & Conditions]]
 - [[Attributes]]
+
+## Other
+
+- [[Config]]
 - [[Compat]]
 - [[Commands]]
