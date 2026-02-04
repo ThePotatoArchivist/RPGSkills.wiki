@@ -122,3 +122,106 @@ Default:
 |  8 | +25% | +30% | +15% |
 |  9 | +30% | +35% | +22% |
 | 10 | +35% | +40% | +30% |
+
+## Default config
+
+```json
+{
+  "attribute_increase_per_boss": {
+    "minecraft:generic.attack_damage": 1.0,
+    "minecraft:generic.max_health": {
+      "amount": 0.15,
+      "operation": "add_multiplied_base"
+    }
+  },
+  "attribute_increases_boss": [
+    {
+      "minecraft:generic.armor": -0.5,
+      "minecraft:generic.attack_damage": -0.75,
+      "minecraft:generic.max_health": -0.45
+    },
+    {
+      "minecraft:generic.armor": -0.3,
+      "minecraft:generic.attack_damage": -0.72,
+      "minecraft:generic.max_health": -0.25
+    },
+    {
+      "minecraft:generic.armor": -0.15,
+      "minecraft:generic.attack_damage": -0.65,
+      "minecraft:generic.max_health": -0.1
+    },
+    {
+      "minecraft:generic.armor": 0.0,
+      "minecraft:generic.attack_damage": -0.55,
+      "minecraft:generic.max_health": 0.0
+    },
+    {
+      "minecraft:generic.armor": 0.08,
+      "minecraft:generic.attack_damage": -0.35,
+      "minecraft:generic.max_health": 0.05
+    },
+    {
+      "minecraft:generic.armor": 0.15,
+      "minecraft:generic.attack_damage": -0.18,
+      "minecraft:generic.max_health": 0.1
+    },
+    {
+      "minecraft:generic.armor": 0.2,
+      "minecraft:generic.attack_damage": 0.0,
+      "minecraft:generic.max_health": 0.15
+    },
+    {
+      "minecraft:generic.armor": 0.25,
+      "minecraft:generic.attack_damage": 0.08,
+      "minecraft:generic.max_health": 0.2
+    },
+    {
+      "minecraft:generic.armor": 0.3,
+      "minecraft:generic.attack_damage": 0.15,
+      "minecraft:generic.max_health": 0.25
+    },
+    {
+      "minecraft:generic.armor": 0.35,
+      "minecraft:generic.attack_damage": 0.22,
+      "minecraft:generic.max_health": 0.3
+    },
+    {
+      "minecraft:generic.armor": 0.4,
+      "minecraft:generic.attack_damage": 0.3,
+      "minecraft:generic.max_health": 0.35
+    }
+  ],
+  "level_cap_base": 10,
+  "level_cap_increase_per_boss": 10,
+  "skill_point_divisor_advancement": 1,
+  "skill_point_divisor_block": 2,
+  "skill_point_divisor_entity_default": 2,
+  "skill_point_max_entity_default": 100,
+  "skill_points_chunk": 7,
+  "skill_points_entity": {
+    "rpgskills:bosses/basic": 30,
+    "rpgskills:bosses/dlc": 8000,
+    "rpgskills:bosses/early": 500,
+    "rpgskills:bosses/final": 4000,
+    "rpgskills:bosses/mid": 800,
+    "rpgskills:bosses/miniboss": 10
+  },
+  "skill_points_from_breeding": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 2,
+    "min_inclusive": 1
+  },
+  "skill_points_from_fishing": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 3,
+    "min_inclusive": 1
+  },
+  "skill_points_spawner": 20,
+  "skill_points_structure": {
+    "rpgskills:skill/boss": 80,
+    "rpgskills:skill/hard": 50,
+    "rpgskills:skill/mid": 30
+  },
+  "skill_points_structure_default": 7
+}
+```
