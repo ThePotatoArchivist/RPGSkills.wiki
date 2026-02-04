@@ -28,7 +28,7 @@ A **lock group** specifies a collection of interactions that will be gated behin
 
 Example: A lock group requires Dexterity 2 and Vitality 1 to use a bow
 
-<img width="788" height="561" alt="Lock Group UI" src="https://github.com/user-attachments/assets/090d92d6-feff-46b5-bbc5-d08cc276eecf" />
+<img width="485" height="285" alt="Tooltip for an item with unlock requirements" src="https://github.com/user-attachments/assets/4c6e61f2-1344-49f6-83bd-7e7c3da13565" />
 
 ## [[Class]]
 
