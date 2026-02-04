@@ -4,6 +4,13 @@
 
 A **lock group** specifies a collection of interactions that will be gated behind certain skill requirements. The interactions that can be blocked currently are using items, using blocks, using entities, crafting items, and applying enchantments on anvil. A lock group can require multiple skills and have alternative unlock paths.
 
+## UI
+
+Lock groups are listed in their related skills in the skill menu. They list the objects that are unlocked and any additional skill requirements.
+
+<img width="788" height="561" alt="Lock Group UI" src="https://github.com/user-attachments/assets/090d92d6-feff-46b5-bbc5-d08cc276eecf" />
+
+
 ## Blockable Interactions
 
 ### Item
