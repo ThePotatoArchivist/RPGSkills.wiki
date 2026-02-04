@@ -4,6 +4,17 @@ Levels can be spent to upgrade **skills**. Each skill has a number of **skill le
 
 ## UI
 
+The player's skill levels can be viewed in the skills menu, by default bound to <kbd>O</kbd>.
+
+<img width="541" height="702" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
+
+The button on the right of each skill will spend one spendable level to upgrade that skill.
+
+Click on a skill to open the skill's menu, which shows what gets unlocked by each level in that skill.
+
+<img width="787" height="562" alt="Skill UI" src="https://github.com/user-attachments/assets/3d7e5223-71ed-40a0-8459-8924a6787b5b" />
+
+
 ## JSON Format
 
 Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
