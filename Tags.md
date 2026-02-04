@@ -18,9 +18,15 @@ Blocks in this tag will not drop skill points proportional to their dropped XP.
 
 ### `#rpgskills:increases_level_cap`
 
+Killing entities in this tag will raise the level cap, as well as display chat and screen messages.
+
 ### `#rpgskills:ignores_skill_source`
 
+Entities in this tag will ignore regional skill point limits, and will always drop their configured amount of skill points.
+
 ### `#rpgskills:boss_attribute_affected`
+
+Entities in this tag will receive separate attribute modifications from the default monster attribute buffs.
 
 ## Order Tags
 
