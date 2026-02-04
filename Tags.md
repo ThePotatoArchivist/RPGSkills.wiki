@@ -1,4 +1,3 @@
-[WIP]
 
 The mod references various tags to determine certain behaviors.
 
