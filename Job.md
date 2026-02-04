@@ -6,7 +6,7 @@
 
 The player's current jobs can be viewed in the jobs menu, by default bound to <kbd>J</kbd>.
 
-<img width="1074" height="650" alt="Job UI" src="https://github.com/user-attachments/assets/9bba1231-00c9-450c-9680-e89490547400" />
+<img width="806" height="488" alt="Job UI" src="https://github.com/user-attachments/assets/9bba1231-00c9-450c-9680-e89490547400" />
 
 Each player can only have at most 10 jobs active. The player can freely activate and deactivate jobs, but deactivating a job will lose its task progress.
 
