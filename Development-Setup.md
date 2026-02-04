@@ -2,4 +2,4 @@ An example datapack has been set up with the files & directories you'll likely w
 
 ## Schemas
 
-The repository includes JSON schemas in [assets/schemas](https://github.com/ThePotatoArchivist/RPGSkills/tree/main/assets/schemas) for all the types of datapack files the mod adds. You can configure your IDE to use those schemas when editing the relevant files.
+The repository includes JSON schemas in [assets/schemas](https://github.com/ThePotatoArchivist/RPGSkills/tree/main/assets/schemas) for all the types of datapack files the mod adds. They will ensure your syntax is correct, although they cannot verify that the entries are spelled correctly and exist. You can configure your IDE to use those schemas when editing the relevant files.
