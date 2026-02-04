@@ -100,7 +100,7 @@ Default: 10
 A map of entity attribute to attribute modifier (without an id). Monsters spawned in the world will receive these attribute modifiers multiplied by the number of bosses defeated. Putting just a number for an attribute will default to `add_value`.
 
 Default:  
-`minecraft:generic.attack_damage`: +1
+`minecraft:generic.attack_damage`: +1  
 `minecraft:generic.max_health`: +15%
 
 ### `attribute_increases_boss`
