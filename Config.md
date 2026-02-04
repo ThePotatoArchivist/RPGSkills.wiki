@@ -1,5 +1,3 @@
-[WIP]
-
 The config file is located at `config/rpgskills.json` and will be automatically created on first run.
 
 ## Skill Point Limits
@@ -25,6 +23,102 @@ Default:
 `rpgskills:skill/hard`: 50  
 `rpgskills:skill/boss`: 80  
 
+### `skill_points_structure_default`
+
+An integer ≥0 specifying the maximum number of skill points each player can harvest by killing mobs spawned in each structure that does not fallinto any of the above rags.
+
+Default: 7
+
 ## Skill Point Drops
 
-`#
+### `skill_points_entity`
+
+A map of entity tag name to integer ≥0 specifying the number of skill points any mob in that tag should drop.
+
+Default:  
+`rpgskills:bosses/miniboss`: 10  
+`rpgskills:bosses/basic`: 30  
+`rpgskills:bosses/early`: 500  
+`rpgskills:bosses/mid`: 800  
+`rpgskills:bosses/final`: 4000  
+`rpgskills:bosses/dlc`: 8000  
+
+### `skill_point_divisor_entity_default`
+
+An integer ≥1. For any entity not in the above tags, its XP drop amount will be ceiling-divided by this value to determine how many skill points it should drop.
+
+Default: 2
+
+### `skill_point_max_entity_default`
+
+An integer ≥0 specifying the maximum skill points an entity not in the above tags can drop.
+
+Default: 100
+
+### `skill_point_divisor_block`
+
+An integer ≥1. For any XP-dropping block, its XP drop amount will be ceiling-divided by this value to determine how many skill points it should drop.
+
+Default: 2
+
+### `skill_point_divisor_advancement`
+
+An integer ≥1. For any advancement that gives XP, its XP amount will be ceiling-divided by this value to determine how many skill points it should give.
+
+Default: 1
+
+### `skill_points_from_fishing`
+
+A [loot number provider](https://minecraft.wiki/w/Loot_table#Number_provider) specifying how many skill points fishing should give.
+
+Default: uniform 1-3
+
+### `skill_points_from_breeding`
+
+A [loot number provider](https://minecraft.wiki/w/Loot_table#Number_provider) specifying how many skill points breeding animals should give.
+
+Default: uniform 1-2
+
+## Level Cap
+
+### `level_cap_base`
+
+An integer ≥0 specifying what the starting level cap should be before any bosses are defeated.
+
+Default: 10
+
+### `level_cap_increase_per_boss`
+
+An integer ≥0 specifying how much the level cap should increase each time a new type of boss is defeated.
+
+Default: 10
+
+## Attribute Increases
+
+### `attribute_increase_per_boss`
+
+A map of entity attribute to attribute modifier (without an id). Monsters spawned in the world will receive these attribute modifiers multiplied by the number of bosses defeated. Putting just a number for an attribute will default to `add_value`.
+
+Default:  
+`minecraft:generic.attack_damage`: +1
+`minecraft:generic.max_health`: +15%
+
+### `attribute_increases_boss`
+
+A list of maps of entity attribute to attribute modifier (without id). Bosses spawned in the world will receive the attribute modifiers of the list item based on the number of bosses defeated. For example, if 3 types of bosses have been defeated then new bosses will receive attribute modifiers from the fourth map in the list. Putting just a number for an attribute will default to `add_multiplied_base`. If the number of bosses defeated is greater than the length of the list it will use the last item.
+
+Default:
+
+| Bosses Defeated | `minecraft:generic.max_health` | `minecraft:generic.armor` | `minecraft:generic.attack_damage` |
+| --------------- | ------------------------------ | ------------------------- | --------------------------------- |
+|  0 | -45% | -50% | -75% |
+|  1 | -25% | -30% | -72% |
+|  2 | -10% | -15% | -65% |
+|  3 | +0% | +0% | -55% |
+|  4 | +5% | +8% | -35% |
+|  5 | +10% | +15% | -18% |
+|  6 | +15% | +20% | +0% |
+|  7 | +20% | +25% | +8% |
+|  8 | +25% | +30% | +15% |
+|  9 | +30% | +35% | +22% |
+| 10 | +35% | +40% | +30% |
