@@ -4,7 +4,7 @@
 
 ## UI
 
-The player's current jobs can be viewed in the jobs menu, by default bound to `J`.
+The player's current jobs can be viewed in the jobs menu, by default bound to <kbd>J</kbd>.
 
 ## Tasks
 
