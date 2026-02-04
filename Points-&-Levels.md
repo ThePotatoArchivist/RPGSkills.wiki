@@ -1,5 +1,3 @@
-[WIP]
-
 ## Overview
 
 Various interactions in the world will drop skill points. Each time you collect enough points you will gain skill levels, and the number of points required to level up increases with your level. These levels can be spent to upgrade skills, but this does not decrease the level up cost. For example, a player can be at level 5 but only have 2 spendable levels because they spent 3 levels previously.
