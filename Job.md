@@ -33,10 +33,11 @@ Skills are defined at `data/<namespace>/rpgskills/job/<path>.json`
   "spawn_as_orbs": true,
 
   // A list of tasks that all need to be completed to complete this job
-  "tasks": {
+  "tasks": [
+    {
 
-    // Each task needs an arbitrary id
-    "eat_pork": {
+      // arbitrary name to identify the task
+      "id": "eat_pork",
 
       // Description of the task to perform
       "description": "Eat porkchop",
@@ -57,7 +58,7 @@ Skills are defined at `data/<namespace>/rpgskills/job/<path>.json`
       }
 
     }
-  }
+  ]
 }
 ```
 
@@ -68,8 +69,9 @@ Skills are defined at `data/<namespace>/rpgskills/job/<path>.json`
   "name": "Example Job",
   "cooldown_ticks": 6000,
   "reward_points": 20,
-  "tasks": {
-    "eat_pork": {
+  "tasks": [
+    {
+      "id": "eat_pork",
       "description": "Eat porkchop",
       "count": 4,
       "trigger": "minecraft:consume_item",
@@ -82,6 +84,6 @@ Skills are defined at `data/<namespace>/rpgskills/job/<path>.json`
         }
       }
     }
-  }
+  ]
 }
 ```
