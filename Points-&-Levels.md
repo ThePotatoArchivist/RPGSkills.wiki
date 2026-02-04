@@ -8,6 +8,8 @@ Various interactions in the world will drop skill points. Each time you collect 
 
 The player's current level, progress, and spendable levels can be viewed in the skills menu, by default bound to <kbd>O</kbd>.
 
+<img width="541" height="702" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
+
 ## Sources
 
 - Killing mobs will drop skill points proportional to the amount of XP they would normally drop, by default half (configurable). Skill point drops from mobs are subject to [Regional Point Limits](#regional-point-limits).
