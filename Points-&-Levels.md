@@ -4,6 +4,8 @@
 
 Various interactions in the world will drop skill points. Each time you collect enough points you will gain skill levels, and the number of points required to level up increases with your level. These levels can be spent to upgrade skills, but this does not decrease the level up cost. For example, a player can be at level 5 but only have 2 spendable levels because they spent 3 levels previously.
 
+<img width="445" height="440" alt="Skill Point Orbs" src="https://github.com/user-attachments/assets/6e45ad4f-44f4-46bd-8446-90145da679c2" />
+
 ## UI
 
 The player's current level, progress, and spendable levels can be viewed in the skills menu, by default bound to <kbd>O</kbd>.
