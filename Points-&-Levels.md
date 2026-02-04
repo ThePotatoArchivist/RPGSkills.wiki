@@ -8,6 +8,11 @@ Various interactions in the world will drop skill points. Each time you collect 
 
 ## UI
 
+When the player picks up skill points, the XP bar will briefly be replaced with the skill bar which displays progress to the next level and the number of spendable levels the player has.
+
+<img width="573" height="124" alt="image" src="https://github.com/user-attachments/assets/53deb681-f0a0-4ef8-84b9-0fe6d465624f" />
+
+
 The player's current level, progress, and spendable levels can be viewed in the skills menu, by default bound to <kbd>O</kbd>.
 
 <img width="541" height="702" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
