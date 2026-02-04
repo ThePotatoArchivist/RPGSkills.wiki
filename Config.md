@@ -1,4 +1,4 @@
-The config file is located at `config/rpgskills.json` and will be automatically created on first run.
+The config file controls various global values. It is entirely server-side and does not need to match on the client. It is located at `config/rpgskills.json` and will be automatically created on first run.
 
 ## Skill Point Limits
 
