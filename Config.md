@@ -69,13 +69,13 @@ Default: 1
 
 ### `skill_points_from_fishing`
 
-A [loot number provider](https://minecraft.wiki/w/Loot_table#Number_provider) specifying how many skill points fishing should give.
+An [int provider](https://minecraft.wiki/w/Template:Nbt_inherit/int_provider) specifying how many skill points fishing should give.
 
 Default: uniform 1-3
 
 ### `skill_points_from_breeding`
 
-A [loot number provider](https://minecraft.wiki/w/Loot_table#Number_provider) specifying how many skill points breeding animals should give.
+An [int provider](https://minecraft.wiki/w/Template:Nbt_inherit/int_provider) specifying how many skill points breeding animals should give.
 
 Default: uniform 1-2
 
