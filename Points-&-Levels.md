@@ -2,22 +2,22 @@
 
 Various interactions in the world will drop skill points. Each time you collect enough points you will gain skill levels, and the number of points required to level up increases with your level. These levels can be spent to upgrade skills, but this does not decrease the level up cost. For example, a player can be at level 5 but only have 2 spendable levels because they spent 3 levels previously.
 
-<img width="128" height="128" alt="skill_orb" src="https://github.com/user-attachments/assets/f34bea64-f914-46ae-b4cb-0a540e459d6a" />
+<img width="128" alt="skill_orb" src="https://github.com/user-attachments/assets/f34bea64-f914-46ae-b4cb-0a540e459d6a" />
 
 <br />
 
-<img width="445" height="440" alt="Skill Point Orbs" src="https://github.com/user-attachments/assets/6e45ad4f-44f4-46bd-8446-90145da679c2" />
+<img width="445" alt="Skill Point Orbs in the world" src="https://github.com/user-attachments/assets/6e45ad4f-44f4-46bd-8446-90145da679c2" />
 
 ## UI
 
 When the player picks up skill points, the XP bar will briefly be replaced with the skill bar which displays progress to the next level and the number of spendable levels the player has.
 
-<img width="573" height="124" alt="image" src="https://github.com/user-attachments/assets/53deb681-f0a0-4ef8-84b9-0fe6d465624f" />
+<img width="573" alt="Skill bar in HUD" src="https://github.com/user-attachments/assets/53deb681-f0a0-4ef8-84b9-0fe6d465624f" />
 
 
 The player's current level, progress, and spendable levels can be viewed in the skills menu, by default bound to <kbd>O</kbd>.
 
-<img width="541" height="702" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
+<img width="541" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
 
 ## Sources
 
