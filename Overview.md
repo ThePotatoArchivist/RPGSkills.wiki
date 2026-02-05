@@ -8,7 +8,7 @@ Various interactions in the world such as killing mobs and mining ores will drop
 
 <br />
 
-<img width="445" height="440" alt="Skill Point Orbs" src="https://github.com/user-attachments/assets/6e45ad4f-44f4-46bd-8446-90145da679c2" />
+<img width="445" alt="Skill Point Orbs" src="https://github.com/user-attachments/assets/6e45ad4f-44f4-46bd-8446-90145da679c2" />
 
 ### [[Boss Mechanics]]
 
@@ -20,7 +20,7 @@ Levels can be spent to upgrade **skills**. Each skill has a number of **skill le
 
 Example: Dexterity level 2 increases movement speed by 5%
 
-<img width="541" height="702" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
+<img width="541" alt="Skills UI" src="https://github.com/user-attachments/assets/ba8875e6-cec3-4438-8ef4-5af1e4066aff" />
 
 ## [[Lock Group]]
 
@@ -28,7 +28,7 @@ A **lock group** specifies a collection of interactions that will be gated behin
 
 Example: A lock group requires Dexterity 2 and Vitality 1 to use a bow
 
-<img width="485" height="285" alt="Tooltip for an item with unlock requirements" src="https://github.com/user-attachments/assets/4c6e61f2-1344-49f6-83bd-7e7c3da13565" />
+<img width="485" alt="Tooltip for an item with unlock requirements" src="https://github.com/user-attachments/assets/4c6e61f2-1344-49f6-83bd-7e7c3da13565" />
 
 ## [[Class]]
 
@@ -36,7 +36,7 @@ When a player first joins the world, they may pick one of many **classes**. A cl
 
 Example: An archer class starts with 2 levels in Dexterity and 1 level in Vitality
 
-<img width="809" height="540" alt="Class selection dialog" src="https://github.com/user-attachments/assets/775ccecd-1ef7-4c42-a67b-1c6fb15fae40" />
+<img width="809" alt="Class selection dialog" src="https://github.com/user-attachments/assets/775ccecd-1ef7-4c42-a67b-1c6fb15fae40" />
 
 ## [[Job]]
 
@@ -44,4 +44,4 @@ Example: An archer class starts with 2 levels in Dexterity and 1 level in Vitali
 
 Example: A fletching job requires the player to break 64 gravel and craft 32 arrows, rewarding the player with 8 skill points and going on a 3 minute cooldown
 
-<img width="806" height="488" alt="Job UI" src="https://github.com/user-attachments/assets/9bba1231-00c9-450c-9680-e89490547400" />
+<img width="806" alt="Job UI" src="https://github.com/user-attachments/assets/9bba1231-00c9-450c-9680-e89490547400" />
