@@ -29,7 +29,7 @@ Sets the number of points the specified player has to the specified amount
 `/skills points <player> add <amount>`  
 Adds the specified number of points to that player
 
-Spendable levels
+## Spendable levels
 
 Commands to manage how many spendable levels a player has
 
