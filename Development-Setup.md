@@ -7,3 +7,5 @@ Since there will be many files that could potentially have loading errors, [Data
 ## Schemas
 
 The repository includes JSON schemas in [assets/schemas](https://github.com/ThePotatoArchivist/RPGSkills/tree/main/assets/schemas) for all the types of datapack files the mod adds. They will ensure your syntax is correct, although they cannot verify that the entries are spelled correctly and exist. You can configure your IDE to use those schemas when editing the relevant files.
+
+Because of the number of different advancement triggers, job triggers and conditions are not covered by the schema. It is recommended to use Misode and reference the Minecraft wiki for those, see [[Job]] for more information.
