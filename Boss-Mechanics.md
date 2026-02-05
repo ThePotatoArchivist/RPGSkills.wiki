@@ -11,4 +11,4 @@ To encourage players to fight bosses, there is a level cap that players cannot l
 
 ## Buffs
 
-Defeating new types of bosses also globally increases the difficulty by giving monsters stat buffs, the specifics of which are configurable. Bosses will also have separately configurable stat buffs applied to them.
+Defeating new types of bosses also globally increases the difficulty by giving monsters stat buffs, by default +1 attack damage and +15% max health but everything is configurable. Bosses will also have separately configurable stat buffs applied to them. The default config expects 10 bosses so if you have a different number you probably want to modify that config.
