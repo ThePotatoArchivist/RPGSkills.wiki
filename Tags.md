@@ -21,7 +21,7 @@ Killing entities in this tag will raise the level cap, as well as display chat a
 
 ### `#rpgskills:ignores_skill_source`
 
-Entities in this tag will ignore regional skill point limits, and will always drop their configured amount of skill points.
+Entities in this tag will ignore [regional point limits](Points-%26-Levels#regional-point-limits), and will always drop their configured amount of skill points.
 
 ### `#rpgskills:boss_attribute_affected`
 
