@@ -49,6 +49,8 @@ Holding <kbd>Left Shift</kbd> (configurable) while hovering an item will display
 
 Lock groups are defined at `data/<namespace>/rpgskills/lockgroup/<path>.json`
 
+*Note: The comments are not valid JSON, they are only included to explain the format. A version without comments can be found at the bottom.*
+
 ```jsonc
 {
   // Requirements to unlock the content in this lock group
