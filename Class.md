@@ -15,6 +15,8 @@ When a player joins the world for the first time, they will be presented with a 
 
 Classes are defined at `data/<namespace>/rpgskills/class/<path>.json`
 
+*Note: The comments are not valid JSON, they are only included to explain the format. A version without comments can be found at the bottom.*
+
 ```jsonc
 {
   // Name of the class
