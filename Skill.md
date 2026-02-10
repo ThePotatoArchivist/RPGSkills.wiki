@@ -19,6 +19,8 @@ Click on a skill to open the skill's menu, which shows what gets unlocked by eac
 
 Skills are defined at `data/<namespace>/rpgskills/skill/<path>.json`
 
+*Note: The comments are not valid JSON, they are only included to explain the format. A version without comments can be found at the bottom.*
+
 <!--*Required
 
 (root object)  
