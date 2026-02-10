@@ -21,6 +21,8 @@ Tasks are based on advancement triggers and conditions. You can use [Misode](htt
 
 Skills are defined at `data/<namespace>/rpgskills/job/<path>.json`
 
+*Note: The comments are not valid JSON, they are only included to explain the format. A version without comments can be found at the bottom.*
+
 ```jsonc
 {
   // Name of the job
