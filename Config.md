@@ -81,7 +81,7 @@ Default: uniform 1-2
 
 ### `proximity_defeat_range`
 
-An integer ≥0 specifying how close in a cubic radius players must be to a proximity-defeated entity to be be considered a defeater. See [`#rpgskills:proximity_defeat`](Tags#rpgskills:proximity_defeat) for more details.
+An integer ≥0 specifying how close in a cubic radius players must be to a proximity-defeated entity to be be considered a defeater. See [`#rpgskills:proximity_defeat`](Tags#rpgskillsproximity_defeat) for more details.
 
 Default: 100
 
