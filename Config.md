@@ -213,7 +213,6 @@ Default:
   "skill_points_chunk": 7,
   "skill_points_entity": {
     "rpgskills:bosses/basic": 30,
-    "rpgskills:bosses/dlc": 8000,
     "rpgskills:bosses/early": 500,
     "rpgskills:bosses/final": 4000,
     "rpgskills:bosses/mid": 800,
