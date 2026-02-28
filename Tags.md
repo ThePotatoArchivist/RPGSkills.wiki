@@ -27,6 +27,18 @@ Entities in this tag will ignore [regional point limits](Points-%26-Levels#regio
 
 Entities in this tag will receive separate attribute modifications from the default monster attribute buffs.
 
+### `#rpgskills:repeated_defeat_ignores_custom_skill_drop`
+
+Entities in this tag will only drop the amount of skill points configured in [`skill_points_entity`](Config#skill_points_entity) the first time they are defeated, and use the fallback formula subssequent times. The entity must also be in `#rpgskills:increases_level_cap` to have an effect, as only those entities are tracked.
+
+### `rpgskills:boss`
+
+Included in all of the above entity tags. In most cases, you should only need to add entities to this tag and not any of the above ones.
+
+### `#rpgskills:proximity_defeat`
+
+Entities in this tag will ignore how much damage players have dealt to it when dropping skill points and instead consider all players within [`proximity_defeat_range`](Config#proximity_defeat_range) to have dealt the maximum possible damage. This is useful for bosses where players never deal direct damage, such as [Qliphoth Awakening](https://modrinth.com/mod/qliphoth-awakening).
+
 ## Order Tags
 
 Skills, classes, and lock groups each have a `#rpgskills:order` tag that determines the order those elements are displayed in UIs, similar to the `#minecraft:tooltip_order` tag for vanilla enchantments.
