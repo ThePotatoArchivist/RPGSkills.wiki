@@ -204,6 +204,8 @@ Default:
   ],
   "level_cap_base": 10,
   "level_cap_increase_per_boss": 10,
+  "level_cap_remove_boss_count": -1,
+  "proximity_defeat_range": 100,
   "skill_point_divisor_advancement": 1,
   "skill_point_divisor_block": 2,
   "skill_point_divisor_entity_default": 2,
