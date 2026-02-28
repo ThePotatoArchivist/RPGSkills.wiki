@@ -79,6 +79,12 @@ An [int provider](https://minecraft.wiki/w/Template:Nbt_inherit/int_provider) sp
 
 Default: uniform 1-2
 
+### `proximity_defeat_range`
+
+An integer ≥0 specifying how close in a cubic radius players must be to a proximity-defeated entity to be be considered a defeater. See [`#rpgskills:proximity_defeat`](Tags#rpgskills:proximity_defeat) for more details.
+
+Default: 100
+
 ## Level Cap
 
 ### `level_cap_base`
@@ -92,6 +98,12 @@ Default: 10
 An integer ≥0 specifying how much the level cap should increase each time a new type of boss is defeated.
 
 Default: 10
+
+### `level_cap_remove_boss_count`
+
+An integer ≥-1 specifying how many bosses must be defeated to remove the level cap. 0 means there is no level cap. -1 is a special value which means all bosses must be defeated.
+
+Default: -1
 
 ## Attribute Increases
 
