@@ -40,8 +40,7 @@ Default:
 `rpgskills:bosses/basic`: 30  
 `rpgskills:bosses/early`: 500  
 `rpgskills:bosses/mid`: 800  
-`rpgskills:bosses/final`: 4000  
-`rpgskills:bosses/dlc`: 8000  
+`rpgskills:bosses/final`: 4000
 
 ### `skill_point_divisor_entity_default`
 
