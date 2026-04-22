@@ -55,20 +55,18 @@ Lock groups are defined at `data/<namespace>/rpgskills/lockgroup/<path>.json`
 {
   // Requirements to unlock the content in this lock group
   // This lock group requires 3 levels in dexterity and 6 levels in strength
-  "requirements": {
-    "example:dexterity": 3,
-    "example:strength": 6
-  },
-
-  // Can also be an array for alternative requirements
-  // This lock group requires 3 dexterity & 6 strength OR 4 vitality
   "requirements": [
+    { "example:dexterity": 3 },
+    { "example:strength": 6 }
+  ],
+
+  // Each object can have multiple entries for multiple unlock paths.
+  // This lock group requires 4 vitality, AND 3 dexterity or 6 strength.
+  "requirements": [
+    { "example:vitality": 4 },
     {
       "example:dexterity": 3,
       "example:strength": 6
-    },
-    {
-      "example:vitality": 4
     }
   ],
 
@@ -81,7 +79,7 @@ Lock groups are defined at `data/<namespace>/rpgskills/lockgroup/<path>.json`
 
   "blocks": {
    
-    // Can optionally include a message that appears when the player tries to perform this interaction
+    // Each group can optionally include a message that appears when the player tries to perform this interaction
     "message": "You haven't learned how to craft",
 
     "entries": [
@@ -111,10 +109,10 @@ Lock groups are defined at `data/<namespace>/rpgskills/lockgroup/<path>.json`
 
 ```json
 {
-  "requirements": {
-    "example:dexterity": 3,
-    "example:strength": 6
-  },
+  "requirements": [
+    { "example:dexterity": 3 },
+    { "example:strength": 6 }
+  ],
   "items": [
     "minecraft:stone",
     "#minecraft:buttons"
