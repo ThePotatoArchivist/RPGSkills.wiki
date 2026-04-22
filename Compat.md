@@ -33,3 +33,7 @@ Crafting items with any workbench will trigger crafting advancements
 ### L_Ender's Cataclysm
 
 Mechanical fusion recipes can be locked
+
+### Penchant
+
+In the custom enchanting table, players will not be able to apply enchantments they have not unlocked
