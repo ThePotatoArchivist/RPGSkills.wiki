@@ -1,1 +1,0 @@
-There is an unobtainable, untextured item that can be drank to restore your levels to your class's base levels and refund all your spent skill levels, allowing you to invest them differently. It has the same effect as `/skills class set <player> <current class>`. You can get it using `/give @s rpgskills:respec_item`.
